@@ -1,0 +1,15 @@
+loguru
+mkdocs
+pip
+python-dotenv
+ruff
+tqdm
+typer
+pandas
+numpy
+scikit-learn
+matplotlib  
+seaborn
+scipy
+dvc[all]
+-e .
