@@ -12,4 +12,7 @@ matplotlib
 seaborn
 scipy
 dvc[all]
+fastapi
+uvicorn
+pydantic
 -e .
